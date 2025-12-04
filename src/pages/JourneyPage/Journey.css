@@ -1,0 +1,205 @@
+
+/* MAIN SECTION */
+.journey-section {
+  padding: 60px 80px;
+  font-family: Arial, sans-serif;
+  margin: 0 auto;
+}
+
+.main-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.sub-title {
+  text-align: center;
+  font-size: 22px;
+  margin: 40px 0 20px;
+}
+
+/* EDUCATION BLOCK */
+.education-block {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  margin: 30px auto;
+  max-width: 900px;
+}
+
+.edu-left,
+.edu-right {
+  width: 40%;
+}
+
+.edu-left h3,
+.edu-right h3 {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.edu-left p,
+.edu-right p {
+  font-size: 14px;
+  margin: 6px 0;
+  color: #444;
+}
+
+.edu-left span,
+.edu-right span {
+  font-size: 14px;
+  color: #666;
+}
+
+.line {
+  width: 2px;
+  height: 80px;
+  background: black;
+}
+
+/* EXPERIENCE */
+.exp-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4rem;
+  margin: 60px 0;
+}
+
+
+.exp-img {
+  width: 350px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.exp-details {
+  max-width: 420px;
+}
+
+.exp-details h3 {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.freelance{
+  display: flex;
+  gap: 2.2rem;
+  align-items: center;
+}
+.company {
+  font-size: 15px;
+  color: #444;
+}
+
+.year {
+  font-size: 14px;
+  color: #444;
+  font-weight: 600;
+}
+
+ul {
+  margin-top: 20px;
+  padding-left: 20px;
+  font-size: 14px;
+  line-height: 1.5rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+
+  .journey-section {
+    padding: 50px 40px;
+  }
+
+  .education-block {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .edu-left,
+  .edu-right {
+    width: 80%;
+  }
+
+  .line {
+    display: none;
+  }
+
+  .exp-container,
+  .exp-container.reverse {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .exp-img {
+    width: 90%;
+  }
+
+  .freelance {
+    justify-content: center;
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  .journey-section {
+    padding: 40px 30px;
+  }
+
+  .main-title {
+    font-size: 28px;
+  }
+
+  .sub-title {
+    font-size: 20px;
+  }
+
+  .exp-details h3 {
+    font-size: 18px;
+  }
+
+  ul {
+    font-size: 13px;
+  }
+}
+
+
+@media (max-width: 480px) {
+
+  .journey-section {
+    padding: 30px 20px;
+  }
+
+  .main-title {
+    font-size: 24px;
+  }
+
+  .sub-title {
+    font-size: 18px;
+  }
+
+  .edu-left h3,
+  .edu-right h3 {
+    font-size: 16px;
+  }
+
+  .edu-left p,
+  .edu-right p,
+  .edu-left span,
+  .edu-right span {
+    font-size: 13px;
+  }
+
+  .exp-img {
+    width: 100%;
+  }
+
+  .freelance {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+}
