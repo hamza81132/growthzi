@@ -5,25 +5,25 @@ const ContactSection = () => {
     <div className="contact-wrapper">
       <div className="left-section">
         <div className="info-item">
-          <img src="/src/assets/svg/globe.svg" alt="icon" />
+          <img src="/svg/globe.svg" alt="icon" />
           <span>karanpatel.dev@gmail.com</span>
         </div>
 
         <div className="info-item">
-          <img src="/src/assets/svg/mail.svg" alt="icon" />
+          <img src="/svg/mail.svg" alt="icon" />
           <span>www.karanpatel.dev</span>
         </div>
 
         <div className="info-item">
-          <img src="/src/assets/svg/call.svg" alt="icon" />
+          <img src="/svg/call.svg" alt="icon" />
           <span>+1 234 567 890</span>
         </div>
 
         <div className="social-icons">
-          <img src="/src/assets/svg/facebook.svg" alt="facebook" />
-          <img src="/src/assets/svg/instagram.svg" alt="instagram" />
-          <img src="/src/assets/svg/linkdin.svg" alt="linkedin" />
-          <img src="/src/assets/svg/pinterst.svg" alt="pinterest" />
+          <img src="/svg/facebook.svg" alt="facebook" />
+          <img src="/svg/instagram.svg" alt="instagram" />
+          <img src="/svg/linkdin.svg" alt="linkedin" />
+          <img src="/svg/pinterst.svg" alt="pinterest" />
         </div>
       </div>
 

@@ -2,10 +2,10 @@ import "./Services.css";
 
  const Services = () => {
   const services = [
-    { title: 'Frontend', img: '/src/assets/images/frontend.jpg' },
-    { title: 'Backend', img: '/src/assets/images/backend.jpg' },
-    { title: 'Database', img: '/src/assets/images/database.jpg' },
-    { title: 'Tools & Others', img: '/src/assets/images/tools.jpg' }
+    { title: 'Frontend', img: '/images/frontend.jpg' },
+    { title: 'Backend', img: '/images/backend.jpg' },
+    { title: 'Database', img: '/images/database.jpg' },
+    { title: 'Tools & Others', img: '/images/tools.jpg' }
   ];
 
   return (

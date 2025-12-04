@@ -45,7 +45,7 @@ export default function Journey() {
 
       <div className="exp-container">
         <img
-          src="/src/assets/images/intern.jpg" 
+          src="/images/intern.jpg" 
           alt="office"
           className="exp-img"
         />
@@ -86,7 +86,7 @@ export default function Journey() {
         
 
         <img
-          src="/src/assets/images/developer.jpg"
+          src="/images/developer.jpg"
           alt="freelancer"
           className="exp-img"
         />

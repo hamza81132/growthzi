@@ -5,7 +5,7 @@ const About = () => {
     <section className="about" id="about">
       <div className="about-container">
         <div className="about-image">
-          <img src="/src/assets/images/karanpatel.jpg" alt="Karan Patel" className="karan-img"/>
+          <img src="/images/karanpatel.jpg" alt="Karan Patel" className="karan-img"/>
         </div>
         <div className="about-content">
           <h2 className="section-title">About Me</h2>

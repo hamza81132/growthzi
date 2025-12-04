@@ -9,7 +9,7 @@ return (
 {/* PROJECT 1 */}
 <div className="project-row">
 <img
-src="/src/assets/images/startup.jpg" 
+src="/images/startup.jpg" 
 alt="project"
 className="project-img"
 />
@@ -34,7 +34,7 @@ management, authentication, and admin dashboard.
 </div>
 
 <img
-src="/src/assets/images/ecomart.jpg" 
+src="/images/ecomart.jpg" 
 alt="ecommerce"
 className="project-img"
 />
@@ -45,22 +45,22 @@ className="project-img"
 
 <div className="testimonial-row">
 <img
-src="/src/assets/images/testimonials.jpg"
+src="/images/testimonials.jpg"
 alt="user"
 className="user-img"
 />
 <img
-src="/src/assets/images/testimonials.jpg"
+src="/images/testimonials.jpg"
 alt="user"
 className="user-img"
 />
 <img
-src="/src/assets/images/testimonials.jpg"
+src="/images/testimonials.jpg"
 alt="user"
 className="user-img"
 />
 <img
-src="/src/assets/images/testimonials.jpg"
+src="/images/testimonials.jpg"
 alt="user"
 className="user-img"
 />
